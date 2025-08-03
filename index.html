@@ -1,14 +1,146 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YT2MP3 Converter</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;700&family=Sen:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+    <header class="taskbar">
+        <div class="logo">
+            <h1 id="siteLogo">YT2MP3</h1>
+        </div>
+        <nav class="navigation">
+            <ul>
+                <li><a href="#" id="homeLink" data-target="home-screen">Home</a></li>
+                <li><a href="#" id="faqLink" data-target="faq-overlay">FAQ</a></li>
+                <li><a href="#" id="newsLink" data-target="news-overlay">News</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container" id="home-screen">
+        <section class="converter-section">
+            <h2 id="mainConverterTitle">YouTube to MP3 Converter</h2>
+            <div class="input-area">
+                <input type="text" id="videoUrl" placeholder="Please insert a valid video URL">
+                <button class="convert-button">Convert</button>
+            </div>
+            <div class="format-buttons">
+                <button class="format-button active" id="mp3-button">MP3</button>
+                <button class="format-button" id="mp4-button">MP4</button>
+            </div>
+        </section>
+
+        <section class="description-section">
+            <h3 id="descriptionHeading">YouTube to MP3</h3>
+            <p>With our YouTube to <span id="dynamicDescriptionFormat">MP3</span> Converter (shortly <span id="dynamicDescriptionShortName">YT2MP3</span>), you are able to convert your favorite YouTube videos to <span id="dynamicDescriptionFormatTwo">MP3 (audio)</span> or MP4 (video) files for free. YT2MP3/YT2MP4 is designed to work on both mobile and desktop devices without the installation of any app.</p>
+
+            <h4 id="howToUseHeading">How to use our YouTube to MP3 Converter:</h4>
+            <ol>
+                <li>Open YouTube.com and search for a video you would like to download.</li>
+                <li>Once you have found a video, you need to copy the video URL. The simplest way is to copy the video URL directly from your browser's address bar. Please note: The video must be playing to obtain the correct URL.</li>
+                <li>Paste the video URL into our YouTube converter and choose your download format. By default, the video will be converted to an <span id="defaultFormatDescription">MP3 (audio)</span> file.</li>
+                <li>Click the „Convert” button to start the conversion of the YouTube video. The conversion may take a few moments. Please note: Only videos with a maximum length of 90 minutes can be converted.</li>
+                <li>Once the conversion is complete, you can download the converted file by clicking the „Download” button.</li>
+            </ol>
+            <p>By using <span id="termsAcceptanceName">YT2MP3</span>, you're accepting our <a href="#terms-of-use">Terms of Use</a>. Thank you for using our simple, fast, and easy YouTube Converter.</p>
+        </section>
+    </main>
+
+    <div id="faq-overlay" class="overlay">
+        <div class="overlay-content">
+            <span class="close-button">&times;</span>
+            <h2>Frequently Asked Questions (FAQ)</h2>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <span class="faq-number">1</span>
+                    <details>
+                        <summary>What is YT2MP3/YT2MP4?</summary>
+                        <p>It's a free online tool that allows you to convert and download YouTube videos into MP3 (audio) or MP4 (video) files without installing any software.</p>
+                    </details>
+                </div>
+                <div class="faq-item">
+                    <span class="faq-number">2</span>
+                    <details>
+                        <summary>How do I convert a YouTube video?</summary>
+                        <p>Simply copy the YouTube video URL, paste it into the input field on our homepage, select your desired format (MP3 or MP4), and click "Convert".</p>
+                    </details>
+                </div>
+                <div class="faq-item">
+                    <span class="faq-number">3</span>
+                    <details>
+                        <summary>Is it really free?</summary>
+                        <p>Yes, our service is completely free to use for all conversions.</p>
+                    </details>
+                </div>
+                <div class="faq-item">
+                    <span class="faq-number">4</span>
+                    <details>
+                        <summary>Do I need to install any software?</summary>
+                        <p>No, YT2MP3/YT2MP4 is a web-based service and works directly in your browser, on both desktop and mobile devices.</p>
+                    </details>
+                </div>
+                <div class="faq-item">
+                    <span class="faq-number">5</span>
+                    <details>
+                        <summary>What is the maximum video length for conversion?</summary>
+                        <p>Currently, you can convert videos with a maximum length of 90 minutes.</p>
+                    </details>
+                </div>
+                 <div class="faq-item">
+                    <span class="faq-number">6</span>
+                    <details>
+                        <summary>What audio quality can I expect for MP3s?</summary>
+                        <p>Our converter aims to provide the best possible audio quality available from the source YouTube video.</p>
+                    </details>
+                </div>
+                <div class="faq-item">
+                    <span class="faq-number">7</span>
+                    <details>
+                        <summary>Can I convert private or age-restricted videos?</summary>
+                        <p>No, our converter can only process publicly available YouTube videos that are not age-restricted.</p>
+                    </details>
+                </div>
+                <div class="faq-item">
+                    <span class="faq-number">8</span>
+                    <details>
+                        <summary>Why is my conversion taking a long time?</summary>
+                        <p>Conversion speed can depend on the video's length, server load, and your internet connection speed. Longer videos naturally take more time.</p>
+                    </details>
+                </div>
+                <div class="faq-item">
+                    <span class="faq-number">9</span>
+                    <details>
+                        <summary>What happens after conversion?</summary>
+                        <p>Once the conversion is complete, a "Download" button will appear, allowing you to save the file to your device.</p>
+                    </details>
+                </div>
+                <div class="faq-item">
+                    <span class="faq-number">10</span>
+                    <details>
+                        <summary>Is using this service legal?</summary>
+                        <p>Converting videos for personal, non-commercial use is generally permitted. However, it's your responsibility to ensure you comply with copyright laws for the content you convert.</p>
+                    </details>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="news-overlay" class="overlay">
+        <div class="overlay-content">
+            <span class="close-button">&times;</span>
+            <h2>Website Updates (News)</h2>
+            <div id="news-list" class="news-list">
+                </div>
+        </div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/9.6.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.6.0/firebase-functions-compat.js"></script>
+
+    <script src="main.js"></script>
 </body>
 </html>
